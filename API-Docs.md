@@ -1,9 +1,13 @@
-##Geo Velocity API Document
+## Geo Velocity API
 
 #### MIME Type
-```
+`
 application/json
-```
+`
+#### Request Type
+`
+POST
+`
 
 #### Request Parameters
 
