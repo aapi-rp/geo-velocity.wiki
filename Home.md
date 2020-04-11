@@ -1,5 +1,7 @@
 Relevant Links: 
 
+Start Here: 
+[Requirements Abstract](https://github.com/aapi-rp/geo-velocity/wiki/Requirements_Abstract)
 
 What is geo Velocity?
 
