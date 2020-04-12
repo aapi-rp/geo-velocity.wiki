@@ -2,7 +2,7 @@ Robert Phillips (Engineering)
 
 ## General
 
-My initial thought of the requirement was I was going to build Geo Velocity in some form, and by the time I got to the bottom of the requirement I realized you guys had the same CTO I did and they went to the same conference, so I got the requirement pretty quick.  That was a joke.  So, with my understanding of the requirement being GV, I started getting deep into the requirement.  Due to some college testing flare thrown into the requirement, I realized there was some gaps.  The first gap I noticed is that it was not explicitly stated that precedingIpAccess, and subsequentIpAccess where being compared to currentGeo.  I assumed this for the project.
+My initial thought of the requirement was I was going to build Geo Velocity in some form, and by the time I got to the bottom of the requirement I realized you guys had the same product manager I did and they went to the same conference, so I got the requirement pretty quick.  That was a joke.  So, with my understanding of the requirement being GV, I started getting deep into the requirement.  Due to some college testing flare thrown into the requirement, I realized there was some gaps.  The first gap I noticed is that it was not explicitly stated that precedingIpAccess, and subsequentIpAccess where being compared to currentGeo.  I assumed this for the project.
 
 I assumed that precedingIpAccess was before currentGeo, and subsequentIpAccess was after currentGeo, but technically this could mean something completely different, and I could have been off base, hopefully I was correct in my assumption.  In a real world scenario, I would get more clarification on the requirements.
 
